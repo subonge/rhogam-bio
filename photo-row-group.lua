@@ -30,6 +30,18 @@ local function is_photo_row(el)
   return el.t == "Div" and el.classes:includes("photo-row")
 end
 
+-- 0단계: Obsidian 크기 지정 문법(![120](...) / ![120x80](...))의 숫자는
+-- 사이트에서 대체텍스트·라이트박스 제목으로 새어 나오지 않게 지움
+local strip_obsidian_size = {
+  Image = function(img)
+    local alt = pandoc.utils.stringify(img.caption)
+    if alt:match("^%d+$") or alt:match("^%d+x%d+$") then
+      img.caption = {}
+      return img
+    end
+  end,
+}
+
 -- 1단계: 여러 장이 붙은 문단 → 한 장씩 문단으로 나눠 .photo-row Div 로 감싸기
 local group_lines = {
   Para = function(el)
@@ -75,4 +87,4 @@ local assign_groups = {
   end,
 }
 
-return { group_lines, assign_groups }
+return { strip_obsidian_size, group_lines, assign_groups }
