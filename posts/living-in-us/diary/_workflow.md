@@ -20,7 +20,7 @@ rhogam.bio 주간 일기 새 글 작성해줘. (메모리의 "주별 일기 연�
 4. 선별본만 dN-slug.jpg (내용 기반 짧은 이름)로 폴더에 변환 저장
 5. posts/living-in-us/diary/2026-08-weekN.md 생성 — 프론트매터에 body-classes: diary-post,
    categories: Living in US, 대표사진 image 지정, draft: false
-6. 사진 여러 장은 ::: {.photo-row} 갤러리(사이 빈 줄), 한 장이면 그냥 ![](../../images/...)
+6. 사진 여러 장은 빈 줄 없이 연달아 쓰면 자동 갤러리(photo-row-group.lua), 한 장이면 그냥 ![](../../images/...)
 7. **영어 버전도 같이 생성**: posts/en/diary/2026-08-weekN.md로 번역본 작성
    (파일명에 .en 안 붙임 — posts/en/ 자체가 언어 구분자. living-in-us/research/
    phd-in-us 등 다른 섹션도 전부 같은 방식으로 posts/en/<섹션>/ 아래에 미러링됨).
@@ -64,14 +64,12 @@ body-classes: diary-post
 ![](../../images/living-in-us/diary/2026-08-weekN/사진.jpg)
 ```
 
-여러 장 가로 스크롤 갤러리 (사진 사이 **빈 줄** 필수):
+여러 장 가로 스크롤 갤러리 — 사진 줄을 **빈 줄 없이 연달아** 쓰면 자동으로 묶임:
 ```
-::: {.photo-row}
 ![](../../images/living-in-us/diary/2026-08-weekN/사진1.jpg)
-
 ![](../../images/living-in-us/diary/2026-08-weekN/사진2.jpg)
-:::
 ```
+(사진 사이에 빈 줄을 넣으면 한 장씩 따로 나옴. 예전 `::: {.photo-row}` 로 감싸는 방식도 그대로 동작)
 
 - 경로는 Obsidian에 사진을 **드래그**하면 자동 입력됨
 - `group=` / `.diary-photo` 안 붙여도 됨 (photo-row-group.lua 필터 + body-classes가 자동 처리)

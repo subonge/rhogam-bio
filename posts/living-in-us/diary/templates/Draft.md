@@ -38,15 +38,11 @@ body-classes: diary-post
 ## Day 2 — 8월 N일 (요일) · 소제목
 
 사진 여러 장을 한 줄에 나란히(좌우 스크롤·넘기기) 넣고 싶으면
-`::: {.photo-row}` 로 감싸고 **사진 사이에 빈 줄**을 넣는다:
+**빈 줄 없이 사진 줄을 연달아** 쓰면 된다 (자동으로 갤러리가 됨):
 
-::: {.photo-row}
 ![](../../../images/living-in-us/diary/2026-08-weekN/사진1.jpg)
-
 ![](../../../images/living-in-us/diary/2026-08-weekN/사진2.jpg)
-
 ![](../../../images/living-in-us/diary/2026-08-weekN/사진3.jpg)
-:::
 
 ---
 
@@ -127,14 +123,12 @@ body-classes: diary-post
 ![](../../../images/living-in-us/diary/2026-08-weekN/사진.jpg)
 ```
 
-여러 장을 한 줄에 나란히(좌우 스크롤 + 넘기기). `::: {.photo-row}` 로 감싸고 **사진 사이에 빈 줄**을 넣는다:
+여러 장을 한 줄에 나란히(좌우 스크롤 + 넘기기). **빈 줄 없이 사진 줄을 연달아** 쓰면 자동으로 갤러리가 된다
+(사진 사이에 빈 줄을 넣으면 한 장씩 따로 나옴. 예전 `::: {.photo-row}` 방식도 그대로 동작):
 
 ```
-::: {.photo-row}
 ![](../../../images/living-in-us/diary/2026-08-weekN/사진1.jpg)
-
 ![](../../../images/living-in-us/diary/2026-08-weekN/사진2.jpg)
-:::
 ```
 
 ### 콜아웃 (Quarto 전용)
