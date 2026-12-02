@@ -9,6 +9,7 @@ project:
 
 filters:
   - photo-row-group.lua
+  - ai-label.lua
 
 website:
   title: "RhoGAM Boy"
@@ -61,4 +62,5 @@ format:
       - photo-row-drag.html
       - lang-switcher.html
       - nav-dropdown.html
+      - site-extras.html
     lightbox: true

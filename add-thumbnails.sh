@@ -71,6 +71,7 @@ for filepath in all_files:
     date  = get_field(r'^date:\s*["\']?(.*?)["\']?\s*$', fm)
     desc  = get_field(r'^description:\s*["\']?(.*?)["\']?\s*$', fm)
     image = get_field(r'^image:\s*(.*?)\s*$', fm)
+    ai    = get_field(r'^ai:\s*["\']?(.*?)["\']?\s*$', fm)
 
     categories = []
     # inline: categories: [A, B]
@@ -104,7 +105,8 @@ for filepath in all_files:
         'description': desc,
         'image': image_url,
         'categories': categories,
-        'url': url
+        'url': url,
+        'ai': ai
     })
 
 posts.sort(key=lambda x: x['date'], reverse=True)
