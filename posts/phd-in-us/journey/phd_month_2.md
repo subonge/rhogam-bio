@@ -1,6 +1,6 @@
 ---
 title: 미국 박사과정 2달차 — 프로젝트를 마무리하는 법
-date: 2026-11-09
+date: 2026-10-16
 categories:
   - PhD in US
   - PhD Journey

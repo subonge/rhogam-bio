@@ -1,7 +1,7 @@
 ---
 lang: en
 title: Two Months Into My US PhD — How to Wrap Up a Project
-date: 2026-11-09
+date: 2026-10-16
 categories:
   - PhD in US
   - PhD Journey

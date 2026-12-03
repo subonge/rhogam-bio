@@ -1,6 +1,6 @@
 ---
 title: 미국 박사과정 4달차 — 첫 논문 초안과 1학기 회고
-date: 2026-12-31
+date: 2026-12-15
 categories:
   - PhD in US
   - PhD Journey
