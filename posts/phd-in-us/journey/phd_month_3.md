@@ -6,9 +6,9 @@ categories:
   - PhD Journey
 description: 같은 랩을 다시 고른 이유와 AI를 활용한 시험 공부법
 draft: false
-image: ../../images/phd-in-us/journey/Thanksgiving_lab.JPG
+image: ../../images/phd-in-us/journey/phd_month_3.JPG
 ---
-![](../../images/phd-in-us/journey/Thanksgiving_lab.JPG)
+![](../../images/phd-in-us/journey/phd_month_3.JPG)
 
 어느덧 미국 박사과정을 시작한지도 3개월이 지나고 있다.
 전보다는 훨씬 호흡이 길어진 느낌이 든다.

@@ -7,9 +7,9 @@ categories:
   - PhD Journey
 description: Why I chose the same lab again, and how I used AI to study for exams
 draft: false
-image: ../../../images/phd-in-us/journey/Thanksgiving_lab.JPG
+image: ../../../images/phd-in-us/journey/phd_month_3.JPG
 ---
-![](../../../images/phd-in-us/journey/Thanksgiving_lab.JPG)
+![](../../../images/phd-in-us/journey/phd_month_3.JPG)
 
 It's already been three months since I started my PhD in the US.
 Things feel like they're moving at a much steadier pace than before.
