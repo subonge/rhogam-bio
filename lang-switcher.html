@@ -22,7 +22,16 @@
   opacity: 0.55;
   transition: opacity 0.15s, color 0.15s;
 }
-.lang-switcher .lang-link.active {
+/* 지금 보고 있는 언어 버튼과 구분선은 숨기고, 바꿀 수 있는 언어 하나만 보여줌
+   (KOR 페이지 → ENG 만, ENG 페이지 → KOR 만) */
+.lang-switcher .lang-link.active,
+.lang-switcher .lang-sep {
+  display: none !important;
+}
+.lang-switcher .lang-link:not(.disabled) {
+  opacity: 0.75;
+}
+.lang-switcher .lang-link:not(.disabled):hover {
   opacity: 1;
   color: #2563EB !important;
 }
