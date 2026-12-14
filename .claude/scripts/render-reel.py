@@ -69,7 +69,7 @@ with sync_playwright() as p:
         n = int(round(dur * FPS))
         proc = subprocess.Popen([FF, '-y', '-loglevel', 'error',
             '-f', 'image2pipe', '-framerate', str(FPS), '-c:v', 'mjpeg', '-i', '-', '-i', wav,
-            '-c:v', 'libx264', '-preset', 'medium', '-crf', '20',
+            '-c:v', 'libx264', '-preset', 'slow', '-crf', '18',
             '-vf', 'scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p',
             '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv',
             '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', OUT], stdin=subprocess.PIPE)
