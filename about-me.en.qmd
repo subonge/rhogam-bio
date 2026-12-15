@@ -38,9 +38,9 @@ The name of this blog, 'GAMRho', is the name of a therapy I hope to create one d
 
 Some antibodies save lives, while others attack our own bodies. I want to study where pathogenic autoantibodies, and the immunological origins that produce them, come from, through the lens of genetics.
 
-- **Inherited?** Which genetic factors contribute to the formation of autoreactive antibodies?
-- **Selected?** How are the T cells that contribute to autoreactive antibodies selected?
-- **Expanded?** How does the makeup of autoreactive antibodies change as we age?
+- **Genetics?** Which genetic factors contribute to the formation of autoreactive antibodies?
+- **Impact?** Which immune signals or events activate autoreactive T cells and drive autoantibody responses?
+- **Aging?** How do the types and makeup of autoantibodies change with age?
 
 ## Education & Experience
 
