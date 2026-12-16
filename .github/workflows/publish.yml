@@ -18,7 +18,7 @@ jobs:
   build-deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -43,6 +43,25 @@ jobs:
         with:
           path: _site
 
+      # deploy-pages asks the artifact service to list this run's artifacts and
+      # looks for "github-pages" in the answer. It does not retry: an empty list
+      # ends the job on the spot, even though the upload above has succeeded.
+      # Our artifact is ~270 MB and the list has been lagging behind the upload,
+      # which failed three of the last four deployments. Give the list a moment,
+      # then allow one more attempt before giving up.
+      - name: Let the artifact reach the run's artifact list
+        run: sleep 30
+
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait before retrying
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 90
+
+      - name: Deploy to GitHub Pages (retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
