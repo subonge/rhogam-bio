@@ -44,7 +44,7 @@ about:
 
 ## 학력 및 경력
 
-- 2026 – : UT Southwestern Medical Center · Ph.D. Program in Basic Biomedical Sciences
+- 2026 – : UT Southwestern Medical Center · 면역학 박사과정, Casanova Lab (지도교수 Shen-ying Zhang)
 - 2024 – 2025 : KATUSA · 병장, 3-2 GSAB, 2nd Infantry Division (Battalion Senior KATUSA)
 - 2024 – 2025 : 서울대학교 의과대학 Functional Genomics Lab · 연구원 (Murim Choi)
 - 2022 – 2024 : 서울대학교 약학대학 · 약학 석사 (M.S.), T Cell Development Lab (You Jeong Lee)
@@ -54,6 +54,8 @@ about:
 
 ::: {.pub}
 **Lee M\*, Park S\***, Choi J, Bae SY, Ryu HS, Kim M, Kwak JG, Lee YJ. [Human MAIT cells undergo clonal selection and expansion during thymic maturation and aging.](https://doi.org/10.1038/s12276-025-01509-x) *Experimental & Molecular Medicine* 57, 1789–1801 (2025). \*공동 제1저자
+
+Lee Y, Choi J, Lee MS, Kim S, Kang JJ, Shin S, Kim TH, Ji SH, **Park S**, Joo S, Lee K, Lee C, Lee H, Im SJ, Kwon O, Lee JY, Lee YJ. [Continuous generation of short-lived resident effector CD8 T cells sustains alopecia areata.](https://doi.org/10.64898/2026.11.16.766888) *bioRxiv* (2026). 프리프린트
 :::
 
 ## CV

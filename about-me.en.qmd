@@ -44,16 +44,18 @@ Some antibodies save lives, while others attack our own bodies. I want to study 
 
 ## Education & Experience
 
-- 2026 – : UT Southwestern Medical Center · Ph.D. Program in Basic Biomedical Sciences
+- 2026 – : UT Southwestern Medical Center · Ph.D. in Immunology, Casanova Lab (advisor Shen-ying Zhang)
 - 2024 – 2025 : KATUSA · Sergeant, 3-2 GSAB, 2nd Infantry Division (Battalion Senior KATUSA)
 - 2024 – 2025 : Seoul National University College of Medicine, Functional Genomics Lab · Research Assistant (Murim Choi)
 - 2022 – 2024 : Seoul National University College of Pharmacy · M.S., T Cell Development Lab (You Jeong Lee)
 - 2018 – 2022 : Seoul National University College of Pharmacy · Pharm.D., licensed pharmacist in Korea
 
-## Selected publication
+## Selected publications
 
 ::: {.pub}
 **Lee M\*, Park S\***, Choi J, Bae SY, Ryu HS, Kim M, Kwak JG, Lee YJ. [Human MAIT cells undergo clonal selection and expansion during thymic maturation and aging.](https://doi.org/10.1038/s12276-025-01509-x) *Experimental & Molecular Medicine* 57, 1789–1801 (2025). \*Co-first authors
+
+Lee Y, Choi J, Lee MS, Kim S, Kang JJ, Shin S, Kim TH, Ji SH, **Park S**, Joo S, Lee K, Lee C, Lee H, Im SJ, Kwon O, Lee JY, Lee YJ. [Continuous generation of short-lived resident effector CD8 T cells sustains alopecia areata.](https://doi.org/10.64898/2026.11.16.766888) *bioRxiv* (2026). Preprint
 :::
 
 ## CV
