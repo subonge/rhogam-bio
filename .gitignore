@@ -1,6 +1,9 @@
 /.quarto/
 /_site/
 
+# macOS 파인더 부산물
+.DS_Store
+
 **/*.quarto_ipynb
 **/*.canvas
 .obsidian/
